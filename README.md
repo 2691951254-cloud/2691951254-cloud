@@ -7,8 +7,8 @@ Windows 免安装绿色工具箱 · 教室管控 · 网络运维
 
 ## 下载
 - 官网（有介绍+下载按钮）：https://2691951254-cloud.github.io/xtoolbox-site/
-- 稳定版 exe：https://gitee.com/xiao-wenbx-toolbox-2026in/xtoolbox-update/releases/latest
-- 开发版 exe：https://gitee.com/xiao-wenbx-toolbox-2026in/xtoolbox-dev/releases/latest
+- 稳定版 exe：https://github.com/2691951254-cloud/xtoolbox-site/releases/download/v3.10.1/XToolbox-v3.10.1.exe
+- 开发版 exe：https://github.com/2691951254-cloud/xtoolbox-site/releases/download/v3.10.1-dev/XToolbox-v3.10.1.exe
 
 ## 主打：教室管控
 一键结束学生机程序、自动跳过教师机、下课一键恢复。
